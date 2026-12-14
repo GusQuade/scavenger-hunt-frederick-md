@@ -1,0 +1,21 @@
+/* theme.css — Treat Crawl colors: strawberry frosting, mint and chocolate. */
+:root{
+  --bg:             #FFF6F8;
+  --bg-deep:        #FDE4EC;
+  --bg-glow:        #DDF3EC;
+  --ink:            #4A2E2A;
+  --ink-soft:       #7D5F5A;
+  --title:          #E0598C;
+  --primary:        #3E9580;
+  --primary-shadow: #2E7464;
+  --accent:         #EC6A9C;
+  --accent-shadow:  #C94E7F;
+  --focus:          #F5A3C4;
+  --done:           #7CCFB7;
+  --dot:            #F2DDE3;
+  --line:           #F3DCE4;
+  --line-strong:    #E6C3CF;
+  --success:        #3E9580;
+  --shadow:         rgba(74,46,42,0.16);
+  --particle-opacity: 0.22;
+}
